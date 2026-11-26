@@ -3,15 +3,18 @@
     {
       "camera_id": "cam-nvr-caiduo-001",
       "channel_ref": "1",
-      "display_name_claim": "2号通道中段",
+      "display_name_claim": "铝排切料",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
-      "online_claim": false,
+      "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "false",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "铝排切料",
+      "observed_at": "2026-11-26T16:08:47.3512115+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-002",
@@ -19,38 +22,47 @@
       "display_name_claim": "铝板切料",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "铝板切料",
+      "observed_at": "2026-11-26T16:08:47.3518796+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-003",
       "channel_ref": "3",
-      "display_name_claim": "铝排切料",
+      "display_name_claim": "3号通道后段",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
-      "online_claim": false,
+      "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "false",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "3号通道后段",
+      "observed_at": "2026-11-26T16:08:47.3524147+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-004",
       "channel_ref": "4",
-      "display_name_claim": "铝板仓门前",
+      "display_name_claim": "不锈钢切料",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
-      "online_claim": false,
+      "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "false",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "不锈钢切料",
+      "observed_at": "2026-11-26T16:08:47.3529334+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-005",
@@ -58,25 +70,31 @@
       "display_name_claim": "3号出货门",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "3号出货门",
+      "observed_at": "2026-11-26T16:08:47.3534289+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-006",
       "channel_ref": "6",
-      "display_name_claim": "出货通道",
+      "display_name_claim": "3号通道",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
-      "online_claim": false,
+      "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "false",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "3号通道",
+      "observed_at": "2026-11-26T16:08:47.3538381+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-007",
@@ -84,25 +102,31 @@
       "display_name_claim": "中间过道前2台",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "中间过道前2台",
+      "observed_at": "2026-11-26T16:08:47.3542148+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-008",
       "channel_ref": "8",
-      "display_name_claim": "3号通道",
+      "display_name_claim": "3号通道前段",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
-      "online_claim": false,
+      "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "false",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "3号通道前段",
+      "observed_at": "2026-11-26T16:08:47.3545768+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-009",
@@ -110,12 +134,15 @@
       "display_name_claim": "3号出货门2",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "3号出货门2",
+      "observed_at": "2026-11-26T16:08:47.3548610+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-010",
@@ -123,12 +150,15 @@
       "display_name_claim": "双头铣1",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "双头铣1",
+      "observed_at": "2026-11-26T16:08:47.3552272+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-011",
@@ -136,12 +166,15 @@
       "display_name_claim": "磨床完工侧面",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "磨床完工侧面",
+      "observed_at": "2026-11-26T16:08:47.3556001+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-012",
@@ -149,12 +182,15 @@
       "display_name_claim": "中间过道后3台",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "中间过道后3台",
+      "observed_at": "2026-11-26T16:08:47.3559789+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-013",
@@ -162,25 +198,31 @@
       "display_name_claim": "1号通道中间",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "1号通道中间",
+      "observed_at": "2026-11-26T16:08:47.3564103+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-014",
       "channel_ref": "14",
-      "display_name_claim": "毛板批量1",
+      "display_name_claim": "铝板双头铣放料区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
-      "online_claim": false,
+      "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "false",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "铝板双头铣放料区",
+      "observed_at": "2026-11-26T16:08:47.3568459+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-015",
@@ -188,12 +230,15 @@
       "display_name_claim": "3号通道锯床1",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "3号通道锯床1",
+      "observed_at": "2026-11-26T16:08:47.3572532+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-016",
@@ -201,12 +246,15 @@
       "display_name_claim": "毛板批量2",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "毛板批量2",
+      "observed_at": "2026-11-26T16:08:47.3575257+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-017",
@@ -214,25 +262,31 @@
       "display_name_claim": "磨床2号",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "磨床2号",
+      "observed_at": "2026-11-26T16:08:47.3578629+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-018-20261112",
       "channel_ref": "18",
-      "display_name_claim": "Camera 01",
+      "display_name_claim": "材多磨床",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "材多磨床",
+      "observed_at": "2026-11-26T16:08:47.3582763+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-019",
@@ -240,12 +294,15 @@
       "display_name_claim": "磨床1号",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
-      "online_claim": false,
+      "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "false",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "磨床1号",
+      "observed_at": "2026-11-26T16:08:47.3586348+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-021",
@@ -253,12 +310,15 @@
       "display_name_claim": "散切1号机",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "散切1号机",
+      "observed_at": "2026-11-26T16:08:47.3589682+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-022",
@@ -266,12 +326,15 @@
       "display_name_claim": "铝整板机",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "铝整板机",
+      "observed_at": "2026-11-26T16:08:47.3593158+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-023",
@@ -279,12 +342,15 @@
       "display_name_claim": "散切机台",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "散切机台",
+      "observed_at": "2026-11-26T16:08:47.3620125+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-033",
@@ -292,12 +358,15 @@
       "display_name_claim": "1号通道锯床",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "1号通道锯床",
+      "observed_at": "2026-11-26T16:08:47.3625239+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-034",
@@ -305,12 +374,15 @@
       "display_name_claim": "3号出货门3",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "3号出货门3",
+      "observed_at": "2026-11-26T16:08:47.3628413+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-035",
@@ -318,25 +390,31 @@
       "display_name_claim": "2号出货门2",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "2号出货门2",
+      "observed_at": "2026-11-26T16:08:47.3631243+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-037",
       "channel_ref": "37",
-      "display_name_claim": "Camera 01",
+      "display_name_claim": "铝板尾料存放区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "铝板尾料存放区",
+      "observed_at": "2026-11-26T16:08:47.3633338+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-038",
@@ -344,25 +422,31 @@
       "display_name_claim": "磨床刷单区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "磨床刷单区",
+      "observed_at": "2026-11-26T16:08:47.3635792+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-039",
       "channel_ref": "39",
-      "display_name_claim": "Camera 01",
+      "display_name_claim": "大双头铣",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "大双头铣",
+      "observed_at": "2026-11-26T16:08:47.3638068+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-044",
@@ -370,12 +454,15 @@
       "display_name_claim": "高速机顶部监控",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
-      "online_claim": false,
+      "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "false",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "高速机顶部监控",
+      "observed_at": "2026-11-26T16:08:47.3640532+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-045",
@@ -383,12 +470,15 @@
       "display_name_claim": "3号通道锯床2",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-caiduo",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "3号通道锯床2",
+      "observed_at": "2026-11-26T16:08:47.3643023+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-001",
@@ -396,12 +486,15 @@
       "display_name_claim": "石林合",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "石林合",
+      "observed_at": "2026-11-26T16:08:46.9190186+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-002",
@@ -409,12 +502,15 @@
       "display_name_claim": "中通快递架",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "中通快递架",
+      "observed_at": "2026-11-26T16:08:46.9192746+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-003",
@@ -422,12 +518,15 @@
       "display_name_claim": "入库3",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "入库3",
+      "observed_at": "2026-11-26T16:08:46.9194987+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-004",
@@ -435,12 +534,15 @@
       "display_name_claim": "仓&氧化称数量",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&氧化称数量",
+      "observed_at": "2026-11-26T16:08:46.9196891+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-005",
@@ -448,12 +550,15 @@
       "display_name_claim": "快递打单区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "快递打单区",
+      "observed_at": "2026-11-26T16:08:46.9199012+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-006",
@@ -461,12 +566,15 @@
       "display_name_claim": "仓@入库6架区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓@入库6架区",
+      "observed_at": "2026-11-26T16:08:46.9201027+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-007",
@@ -474,12 +582,15 @@
       "display_name_claim": "打包台",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "打包台",
+      "observed_at": "2026-11-26T16:08:46.9202894+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-008",
@@ -487,12 +598,15 @@
       "display_name_claim": "外发P货架",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "外发P货架",
+      "observed_at": "2026-11-26T16:08:46.9204857+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-009",
@@ -500,12 +614,15 @@
       "display_name_claim": "仓&QC1桌",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&QC1桌",
+      "observed_at": "2026-11-26T16:08:46.9206700+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-010",
@@ -513,12 +630,15 @@
       "display_name_claim": "仓出货扫单区2",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓出货扫单区2",
+      "observed_at": "2026-11-26T16:08:46.9208510+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-011",
@@ -526,12 +646,15 @@
       "display_name_claim": "品检1",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "品检1",
+      "observed_at": "2026-11-26T16:08:46.9210895+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-012",
@@ -539,12 +662,15 @@
       "display_name_claim": "仓&QC2桌",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&QC2桌",
+      "observed_at": "2026-11-26T16:08:46.9212746+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-013",
@@ -552,12 +678,15 @@
       "display_name_claim": "仓&成品入库桌",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&成品入库桌",
+      "observed_at": "2026-11-26T16:08:46.9214921+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-014",
@@ -565,12 +694,15 @@
       "display_name_claim": "仓&入库2，3架区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&入库2，3架区",
+      "observed_at": "2026-11-26T16:08:46.9217104+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-015",
@@ -578,12 +710,15 @@
       "display_name_claim": "仓&入库1架区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&入库1架区",
+      "observed_at": "2026-11-26T16:08:46.9218956+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-016",
@@ -591,12 +726,15 @@
       "display_name_claim": "外%外发库H架区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "外%外发库H架区",
+      "observed_at": "2026-11-26T16:08:46.9221176+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-017",
@@ -604,12 +742,15 @@
       "display_name_claim": "仓&氧化出收货区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&氧化出收货区",
+      "observed_at": "2026-11-26T16:08:46.9223003+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-018",
@@ -617,12 +758,15 @@
       "display_name_claim": "QC区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "QC区",
+      "observed_at": "2026-11-26T16:08:46.9225087+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-019",
@@ -630,12 +774,15 @@
       "display_name_claim": "顺丰快递架",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "顺丰快递架",
+      "observed_at": "2026-11-26T16:08:46.9227070+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-020",
@@ -643,12 +790,15 @@
       "display_name_claim": "仓&外发送货2架",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&外发送货2架",
+      "observed_at": "2026-11-26T16:08:46.9228895+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-021",
@@ -656,12 +806,15 @@
       "display_name_claim": "外%外发区高",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "外%外发区高",
+      "observed_at": "2026-11-26T16:08:46.9230921+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-022",
@@ -669,12 +822,15 @@
       "display_name_claim": "仓&出货扫单区1",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&出货扫单区1",
+      "observed_at": "2026-11-26T16:08:46.9233095+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-023",
@@ -682,12 +838,15 @@
       "display_name_claim": "仓&出货扫单区3",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&出货扫单区3",
+      "observed_at": "2026-11-26T16:08:46.9235047+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-025",
@@ -695,12 +854,15 @@
       "display_name_claim": "Camera 01",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "Camera 01",
+      "observed_at": "2026-11-26T16:08:46.9236855+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-026",
@@ -708,12 +870,15 @@
       "display_name_claim": "仓&客诉架过道",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&客诉架过道",
+      "observed_at": "2026-11-26T16:08:46.9238639+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-028",
@@ -721,12 +886,15 @@
       "display_name_claim": "铁皮房车床",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "铁皮房车床",
+      "observed_at": "2026-11-26T16:08:46.9241014+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-029",
@@ -734,12 +902,15 @@
       "display_name_claim": "三楼楼梯口",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "三楼楼梯口",
+      "observed_at": "2026-11-26T16:08:46.9242980+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-034",
@@ -747,12 +918,15 @@
       "display_name_claim": "三楼电梯口",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "三楼电梯口",
+      "observed_at": "2026-11-26T16:08:46.9244889+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-036",
@@ -760,12 +934,15 @@
       "display_name_claim": "仓&成品大件区右",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&成品大件区右",
+      "observed_at": "2026-11-26T16:08:46.9246899+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-037",
@@ -773,12 +950,15 @@
       "display_name_claim": "外%外发库E架区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "外%外发库E架区",
+      "observed_at": "2026-11-26T16:08:46.9248728+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-039",
@@ -786,12 +966,15 @@
       "display_name_claim": "U钻打孔区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "U钻打孔区",
+      "observed_at": "2026-11-26T16:08:46.9250751+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-041",
@@ -799,12 +982,15 @@
       "display_name_claim": "厂房后门",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "厂房后门",
+      "observed_at": "2026-11-26T16:08:46.9252576+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-042",
@@ -812,12 +998,15 @@
       "display_name_claim": "外发材料入库架",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "外发材料入库架",
+      "observed_at": "2026-11-26T16:08:46.9254381+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-043",
@@ -825,12 +1014,15 @@
       "display_name_claim": "仓&打包仓门口",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&打包仓门口",
+      "observed_at": "2026-11-26T16:08:46.9256950+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-044",
@@ -838,12 +1030,15 @@
       "display_name_claim": "仓&入库4，5架区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&入库4，5架区",
+      "observed_at": "2026-11-26T16:08:46.9259128+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-046",
@@ -851,12 +1046,15 @@
       "display_name_claim": "外%外发区通道",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "外%外发区通道",
+      "observed_at": "2026-11-26T16:08:46.9261706+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-047",
@@ -864,12 +1062,15 @@
       "display_name_claim": "仓&成品区走道",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&成品区走道",
+      "observed_at": "2026-11-26T16:08:46.9264248+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-048",
@@ -877,12 +1078,15 @@
       "display_name_claim": "阳极分拣区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "阳极分拣区",
+      "observed_at": "2026-11-26T16:08:46.9266956+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-049",
@@ -890,12 +1094,15 @@
       "display_name_claim": "简易车床扫单",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "简易车床扫单",
+      "observed_at": "2026-11-26T16:08:46.9269312+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-050",
@@ -903,12 +1110,15 @@
       "display_name_claim": "仓&打包台",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&打包台",
+      "observed_at": "2026-11-26T16:08:46.9272028+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-051",
@@ -916,12 +1126,15 @@
       "display_name_claim": "仓&表面处理收货区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&表面处理收货区",
+      "observed_at": "2026-11-26T16:08:46.9274932+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-052",
@@ -929,12 +1142,15 @@
       "display_name_claim": "外%外发库D区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "外%外发库D区",
+      "observed_at": "2026-11-26T16:08:46.9277686+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-053",
@@ -942,12 +1158,15 @@
       "display_name_claim": "后加工",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "后加工",
+      "observed_at": "2026-11-26T16:08:46.9280155+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-054",
@@ -955,12 +1174,15 @@
       "display_name_claim": "仓&表面处理称重",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&表面处理称重",
+      "observed_at": "2026-11-26T16:08:46.9282661+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-055",
@@ -968,12 +1190,15 @@
       "display_name_claim": "仓&打包仓过道",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&打包仓过道",
+      "observed_at": "2026-11-26T16:08:46.9284995+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-056",
@@ -981,12 +1206,15 @@
       "display_name_claim": "仓&成品库门口",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&成品库门口",
+      "observed_at": "2026-11-26T16:08:46.9287459+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-057",
@@ -994,12 +1222,15 @@
       "display_name_claim": "仓&客诉架区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&客诉架区",
+      "observed_at": "2026-11-26T16:08:46.9289986+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-058",
@@ -1007,12 +1238,15 @@
       "display_name_claim": "仓&成品大件区左",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&成品大件区左",
+      "observed_at": "2026-11-26T16:08:46.9292460+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-059",
@@ -1020,12 +1254,15 @@
       "display_name_claim": "后加工称数",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "后加工称数",
+      "observed_at": "2026-11-26T16:08:46.9294911+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-060",
@@ -1033,12 +1270,15 @@
       "display_name_claim": "仓&打包仓门口外",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&打包仓门口外",
+      "observed_at": "2026-11-26T16:08:46.9297156+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-061",
@@ -1046,12 +1286,15 @@
       "display_name_claim": "仓&打包仓区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "仓&打包仓区",
+      "observed_at": "2026-11-26T16:08:46.9299713+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-062",
@@ -1059,12 +1302,15 @@
       "display_name_claim": "外%外发收货区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "外%外发收货区",
+      "observed_at": "2026-11-26T16:08:46.9302225+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-064",
@@ -1072,12 +1318,15 @@
       "display_name_claim": "后门区右",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "后门区右",
+      "observed_at": "2026-11-26T16:08:46.9304397+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-001",
@@ -1085,12 +1334,15 @@
       "display_name_claim": "一楼大门口",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "一楼大门口",
+      "observed_at": "2026-11-26T16:08:47.0773630+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-002",
@@ -1098,12 +1350,15 @@
       "display_name_claim": "一楼鱼眼1",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "一楼鱼眼1",
+      "observed_at": "2026-11-26T16:08:47.0776544+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-003",
@@ -1111,12 +1366,15 @@
       "display_name_claim": "一楼快递架",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "一楼快递架",
+      "observed_at": "2026-11-26T16:08:47.0779452+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-004",
@@ -1124,12 +1382,15 @@
       "display_name_claim": "侧门",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "侧门",
+      "observed_at": "2026-11-26T16:08:47.0781802+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-005",
@@ -1137,12 +1398,15 @@
       "display_name_claim": "一楼侧门",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "一楼侧门",
+      "observed_at": "2026-11-26T16:08:47.0783995+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-006-20260815",
@@ -1150,12 +1414,15 @@
       "display_name_claim": "二楼电脑锣",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "二楼电脑锣",
+      "observed_at": "2026-11-26T16:08:47.0786101+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-007-20260815",
@@ -1163,12 +1430,15 @@
       "display_name_claim": "二楼小办公室",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "二楼小办公室",
+      "observed_at": "2026-11-26T16:08:47.0788207+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-008",
@@ -1176,12 +1446,15 @@
       "display_name_claim": "三楼线割扫码",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "三楼线割扫码",
+      "observed_at": "2026-11-26T16:08:47.0790331+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-009",
@@ -1189,12 +1462,15 @@
       "display_name_claim": "三楼线割全区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "三楼线割全区",
+      "observed_at": "2026-11-26T16:08:47.0793031+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-010",
@@ -1202,12 +1478,15 @@
       "display_name_claim": "二楼电脑锣T6",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "二楼电脑锣T6",
+      "observed_at": "2026-11-26T16:08:47.0795030+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-011-20260818",
@@ -1215,12 +1494,15 @@
       "display_name_claim": "尾1仓切铝板",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "尾1仓切铝板",
+      "observed_at": "2026-11-26T16:08:47.0797163+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-012",
@@ -1228,12 +1510,15 @@
       "display_name_claim": "表面处理2",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "表面处理2",
+      "observed_at": "2026-11-26T16:08:47.0799413+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-013-20260821",
@@ -1241,12 +1526,15 @@
       "display_name_claim": "二楼刷单架",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "二楼刷单架",
+      "observed_at": "2026-11-26T16:08:47.0801272+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-014",
@@ -1254,12 +1542,15 @@
       "display_name_claim": "二楼简易钻攻",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "二楼简易钻攻",
+      "observed_at": "2026-11-26T16:08:47.0803236+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-015",
@@ -1267,12 +1558,15 @@
       "display_name_claim": "三楼线割门口",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "三楼线割门口",
+      "observed_at": "2026-11-26T16:08:47.0805075+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-016",
@@ -1280,12 +1574,15 @@
       "display_name_claim": "车床打样区右",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "车床打样区右",
+      "observed_at": "2026-11-26T16:08:47.0806870+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-017-20261117",
@@ -1293,12 +1590,15 @@
       "display_name_claim": "一楼洗手通道",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "一楼洗手通道",
+      "observed_at": "2026-11-26T16:08:47.0808822+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-018",
@@ -1306,12 +1606,15 @@
       "display_name_claim": "外发H架",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "外发H架",
+      "observed_at": "2026-11-26T16:08:47.0810615+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-019",
@@ -1319,12 +1622,15 @@
       "display_name_claim": "三楼激光",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "三楼激光",
+      "observed_at": "2026-11-26T16:08:47.0812805+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-020",
@@ -1332,12 +1638,15 @@
       "display_name_claim": "三楼后加工全区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "三楼后加工全区",
+      "observed_at": "2026-11-26T16:08:47.0814990+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-021",
@@ -1345,12 +1654,15 @@
       "display_name_claim": "三楼线割(办公室门口)",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "三楼线割(办公室门口)",
+      "observed_at": "2026-11-26T16:08:47.0816975+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-022",
@@ -1358,12 +1670,15 @@
       "display_name_claim": "二楼办公室",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "二楼办公室",
+      "observed_at": "2026-11-26T16:08:47.0818984+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-024",
@@ -1371,12 +1686,15 @@
       "display_name_claim": "一楼双头铣",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "一楼双头铣",
+      "observed_at": "2026-11-26T16:08:47.0820778+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-025",
@@ -1384,12 +1702,15 @@
       "display_name_claim": "铁皮房车床大门",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "铁皮房车床大门",
+      "observed_at": "2026-11-26T16:08:47.0822677+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-026",
@@ -1397,12 +1718,15 @@
       "display_name_claim": "三楼办公室",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "三楼办公室",
+      "observed_at": "2026-11-26T16:08:47.0824638+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-027",
@@ -1410,12 +1734,15 @@
       "display_name_claim": "后加工车方机区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "后加工车方机区",
+      "observed_at": "2026-11-26T16:08:47.0826439+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-028",
@@ -1423,12 +1750,15 @@
       "display_name_claim": "二楼楼梯口",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "二楼楼梯口",
+      "observed_at": "2026-11-26T16:08:47.0828504+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-029",
@@ -1436,12 +1766,15 @@
       "display_name_claim": "外发架办公区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "外发架办公区",
+      "observed_at": "2026-11-26T16:08:47.0830381+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-030",
@@ -1449,12 +1782,15 @@
       "display_name_claim": "一楼电脑锣刷单",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "一楼电脑锣刷单",
+      "observed_at": "2026-11-26T16:08:47.0832173+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-031",
@@ -1462,12 +1798,15 @@
       "display_name_claim": "一楼电梯口",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "一楼电梯口",
+      "observed_at": "2026-11-26T16:08:47.0834608+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-032",
@@ -1475,12 +1814,15 @@
       "display_name_claim": "尾料仓2",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
-      "online_claim": false,
+      "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "false",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "尾料仓2",
+      "observed_at": "2026-11-26T16:08:47.0837088+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-033",
@@ -1488,12 +1830,15 @@
       "display_name_claim": "二楼铣床",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "二楼铣床",
+      "observed_at": "2026-11-26T16:08:47.0839616+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-034",
@@ -1501,12 +1846,15 @@
       "display_name_claim": "铁皮房车床区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "铁皮房车床区",
+      "observed_at": "2026-11-26T16:08:47.0842083+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-037",
@@ -1514,12 +1862,15 @@
       "display_name_claim": "财务室",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "财务室",
+      "observed_at": "2026-11-26T16:08:47.0844806+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-038",
@@ -1527,12 +1878,15 @@
       "display_name_claim": "尾1仓前门",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
-      "online_claim": false,
+      "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "false",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "尾1仓前门",
+      "observed_at": "2026-11-26T16:08:47.0846693+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-039",
@@ -1540,12 +1894,15 @@
       "display_name_claim": "二楼刷单区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "二楼刷单区",
+      "observed_at": "2026-11-26T16:08:47.0848622+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-040",
@@ -1553,12 +1910,15 @@
       "display_name_claim": "三楼后加工去披风",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "三楼后加工去披风",
+      "observed_at": "2026-11-26T16:08:47.0850658+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-041",
@@ -1566,12 +1926,15 @@
       "display_name_claim": "外发E架",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "外发E架",
+      "observed_at": "2026-11-26T16:08:47.0852441+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-044",
@@ -1579,12 +1942,15 @@
       "display_name_claim": "尾二仓车床",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "尾二仓车床",
+      "observed_at": "2026-11-26T16:08:47.0854398+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-045",
@@ -1592,12 +1958,15 @@
       "display_name_claim": "三楼闲置",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "三楼闲置",
+      "observed_at": "2026-11-26T16:08:47.0856515+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-046",
@@ -1605,12 +1974,15 @@
       "display_name_claim": "一楼车床靠里面",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "一楼车床靠里面",
+      "observed_at": "2026-11-26T16:08:47.0858582+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-048",
@@ -1618,12 +1990,15 @@
       "display_name_claim": "线割",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "线割",
+      "observed_at": "2026-11-26T16:08:47.0861242+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-049",
@@ -1631,12 +2006,15 @@
       "display_name_claim": "一楼电脑锣过道",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "一楼电脑锣过道",
+      "observed_at": "2026-11-26T16:08:47.0863194+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-050",
@@ -1644,25 +2022,31 @@
       "display_name_claim": "尾1仓后门",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
-      "online_claim": false,
+      "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "false",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "尾1仓后门",
+      "observed_at": "2026-11-26T16:08:47.0865849+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-051",
       "channel_ref": "51",
-      "display_name_claim": "后加工工作台",
+      "display_name_claim": "二楼攻牙机",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "二楼攻牙机",
+      "observed_at": "2026-11-26T16:08:47.0867980+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-052",
@@ -1670,12 +2054,15 @@
       "display_name_claim": "车床",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "车床",
+      "observed_at": "2026-11-26T16:08:47.0870824+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-053",
@@ -1683,12 +2070,15 @@
       "display_name_claim": "外发加过道",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "外发加过道",
+      "observed_at": "2026-11-26T16:08:47.0872761+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-054",
@@ -1696,12 +2086,15 @@
       "display_name_claim": "三楼打包台",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "三楼打包台",
+      "observed_at": "2026-11-26T16:08:47.0874593+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-055",
@@ -1709,12 +2102,15 @@
       "display_name_claim": "后加工收料",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "后加工收料",
+      "observed_at": "2026-11-26T16:08:47.0877086+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-057",
@@ -1722,12 +2118,15 @@
       "display_name_claim": "尾二仓",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "尾二仓",
+      "observed_at": "2026-11-26T16:08:47.0879545+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-058",
@@ -1735,12 +2134,15 @@
       "display_name_claim": "尾二仓",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "尾二仓",
+      "observed_at": "2026-11-26T16:08:47.0881901+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-059",
@@ -1748,12 +2150,15 @@
       "display_name_claim": "一楼料渣区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "一楼料渣区",
+      "observed_at": "2026-11-26T16:08:47.0883746+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-060",
@@ -1761,12 +2166,15 @@
       "display_name_claim": "二楼电梯口",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "二楼电梯口",
+      "observed_at": "2026-11-26T16:08:47.0885770+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-061",
@@ -1774,12 +2182,15 @@
       "display_name_claim": "三楼快走丝",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "三楼快走丝",
+      "observed_at": "2026-11-26T16:08:47.0888155+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-062",
@@ -1787,12 +2198,15 @@
       "display_name_claim": "U钻区",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "U钻区",
+      "observed_at": "2026-11-26T16:08:47.0890104+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-063",
@@ -1800,12 +2214,15 @@
       "display_name_claim": "二楼铣床",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
-      "online_claim": false,
+      "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "false",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "二楼铣床",
+      "observed_at": "2026-11-26T16:08:47.0892775+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-064",
@@ -1813,12 +2230,15 @@
       "display_name_claim": "铁皮房后门口",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-02",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "铁皮房后门口",
+      "observed_at": "2026-11-26T16:08:47.0894656+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-001",
@@ -1826,12 +2246,15 @@
       "display_name_claim": "前台销售1",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "前台销售1",
+      "observed_at": "2026-11-26T16:08:47.2208248+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-002",
@@ -1839,25 +2262,31 @@
       "display_name_claim": "四楼楼梯口",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "四楼楼梯口",
+      "observed_at": "2026-11-26T16:08:47.2210535+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-003-20260904",
       "channel_ref": "3",
-      "display_name_claim": "三楼楼梯间取水处",
+      "display_name_claim": "（NVR名称为空）",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "",
+      "observed_at": "2026-11-26T16:08:47.2212664+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-004",
@@ -1865,12 +2294,15 @@
       "display_name_claim": "食堂2",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "食堂2",
+      "observed_at": "2026-11-26T16:08:47.2214566+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-005",
@@ -1878,12 +2310,15 @@
       "display_name_claim": "四楼刀具柜",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "四楼刀具柜",
+      "observed_at": "2026-11-26T16:08:47.2217110+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-006",
@@ -1891,12 +2326,15 @@
       "display_name_claim": "前台销售",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "前台销售",
+      "observed_at": "2026-11-26T16:08:47.2219358+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-007",
@@ -1904,12 +2342,15 @@
       "display_name_claim": "前台销售",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "前台销售",
+      "observed_at": "2026-11-26T16:08:47.2221270+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-008",
@@ -1917,12 +2358,15 @@
       "display_name_claim": "四楼过道",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "四楼过道",
+      "observed_at": "2026-11-26T16:08:47.2223560+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-009",
@@ -1930,12 +2374,15 @@
       "display_name_claim": "厨房",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "厨房",
+      "observed_at": "2026-11-26T16:08:47.2225432+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-010-20260815",
@@ -1943,12 +2390,15 @@
       "display_name_claim": "四楼瓶装水",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
-      "online_claim": true,
+      "online_claim": false,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "offline",
+      "stream_profiles": [],
+      "nvr_display_name": "四楼瓶装水",
+      "observed_at": "2026-11-26T16:08:47.2227348+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-011-20260815",
@@ -1956,12 +2406,15 @@
       "display_name_claim": "一楼瓶装水",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "一楼瓶装水",
+      "observed_at": "2026-11-26T16:08:47.2229805+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-012",
@@ -1969,12 +2422,15 @@
       "display_name_claim": "食堂3",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "食堂3",
+      "observed_at": "2026-11-26T16:08:47.2231662+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-013",
@@ -1982,12 +2438,15 @@
       "display_name_claim": "磨床2",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "磨床2",
+      "observed_at": "2026-11-26T16:08:47.2233961+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-014",
@@ -1995,12 +2454,15 @@
       "display_name_claim": "厨房1",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "厨房1",
+      "observed_at": "2026-11-26T16:08:47.2236326+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-015",
@@ -2008,12 +2470,15 @@
       "display_name_claim": "磨床3",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "磨床3",
+      "observed_at": "2026-11-26T16:08:47.2238784+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-016",
@@ -2021,25 +2486,31 @@
       "display_name_claim": "一楼快递架TP摄像头",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
-      "online_claim": true,
+      "online_claim": false,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "offline",
+      "stream_profiles": [],
+      "nvr_display_name": "一楼快递架TP摄像头",
+      "observed_at": "2026-11-26T16:08:47.2240998+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-017",
       "channel_ref": "17",
-      "display_name_claim": "Camera 01",
+      "display_name_claim": "磨床仓前门",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "磨床仓前门",
+      "observed_at": "2026-11-26T16:08:47.2243495+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-018-20260825",
@@ -2047,12 +2518,15 @@
       "display_name_claim": "二楼空压机房",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "二楼空压机房",
+      "observed_at": "2026-11-26T16:08:47.2246336+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-019",
@@ -2060,12 +2534,15 @@
       "display_name_claim": "磨床1",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "磨床1",
+      "observed_at": "2026-11-26T16:08:47.2249335+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-020",
@@ -2073,19 +2550,22 @@
       "display_name_claim": "四楼食堂",
       "enabled_claim": null,
       "metadata_provenance": [
-        "offline_maintenance_register"
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
       ],
       "online_claim": true,
       "recorder_id": "nvr-main-03",
-      "status_claim": "true",
-      "stream_profiles": []
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "四楼食堂",
+      "observed_at": "2026-11-26T16:08:47.2252041+08:00"
     }
   ],
   "count_matches_expectation": true,
   "discovered_channel_count": 160,
   "errors": [],
   "expected_channel_count": 160,
-  "observed_at": "2026-11-17T20:38:40+08:00",
+  "observed_at": "2026-11-26T16:08:47.3103302+08:00",
   "privacy": {
     "contains_accounts": false,
     "contains_network_addresses": false,
@@ -2121,5 +2601,7 @@
       "observed_channel_count": 20
     }
   ],
-  "schema_version": "camera-inventory/v1"
+  "schema_version": "camera-inventory/v1",
+  "generated_at": "2026-11-26T16:11:14+08:00",
+  "observation_kind": "live_nvr_input_proxy_configuration_and_status"
 }
