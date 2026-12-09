@@ -1,11 +1,11 @@
 {
   "schema_version": "camera-maintenance-release/v1",
   "maintenance_version": "1.0.1",
-  "created_at": "2026-11-26T16:11:13+08:00",
-  "package_id": "公司摄像头主管协作包_20261126_r02",
-  "camera_count": 160,
+  "created_at": "2026-12-09T11:11:58+08:00",
+  "package_id": "公司摄像头主管协作包_20261209_r01",
+  "camera_count": 161,
   "recorder_count": 4,
-  "change_count": 220,
+  "change_count": 222,
   "baseline": {
     "source_zip_name": "公司摄像头主管协作包_20260802.zip",
     "source_zip_sha256": "6cea4b5bbf3c925d8b1f6ba62aefcc16279ea0bde88d11b9f794246b4851c314",
@@ -24,11 +24,13 @@
     "contains_pixels": false,
     "contains_runtime_state": false
   },
+  "previous_release": "公司摄像头主管协作包_20261126_r02",
+  "observed_at": "2026-12-09T11:09:41.0145418+08:00",
   "live_check_performed": true,
-  "live_observed_at": "2026-11-26T16:08:47.3103302+08:00",
-  "deleted_from_historical_baseline": 24,
-  "added_since_historical_baseline": 12,
-  "renamed_this_sync": 11,
-  "empty_names": 1,
-  "historical_observations_revalidated": false
+  "added_count": 1,
+  "removed_count": 0,
+  "renamed_count": 0,
+  "unnamed_count": 1,
+  "online_count": 158,
+  "offline_count": 3
 }
