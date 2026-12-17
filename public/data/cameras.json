@@ -3241,7 +3241,7 @@
     "sourceName": "仓&成品库门口",
     "recorder": "nvr-main-01",
     "channel": "56",
-    "onlineClaim": true,
+    "onlineClaim": false,
     "evidenceLevel": "E2_direct_observation",
     "evidenceScope": "current_frame",
     "frameClockStatus": "unverified",
@@ -5038,6 +5038,62 @@
     ]
   },
   {
+    "id": "cam-nvr-main-02-035-20261217",
+    "name": "尾二仓门口",
+    "sourceName": "尾二仓门口",
+    "recorder": "nvr-main-02",
+    "channel": "35",
+    "onlineClaim": true,
+    "evidenceLevel": "E1_source_only",
+    "evidenceScope": "source_name_only",
+    "frameClockStatus": "unverified",
+    "timeMappingStatus": "unverified_after_local_change",
+    "periods": [],
+    "zones": [],
+    "capabilities": [
+      "source_name_routing_candidate"
+    ],
+    "routes": [],
+    "unknowns": [
+      "blind_spots_unknown",
+      "camera_time_mapping_unvalidated",
+      "current_scene_unknown",
+      "frame_clock_unverified",
+      "human_review_pending",
+      "lighting_visibility_unknown",
+      "pixel_evidence_unavailable",
+      "view_geometry_unknown"
+    ]
+  },
+  {
+    "id": "cam-nvr-main-02-036-20261217",
+    "name": "一楼料渣堆放区",
+    "sourceName": "一楼料渣堆放区",
+    "recorder": "nvr-main-02",
+    "channel": "36",
+    "onlineClaim": true,
+    "evidenceLevel": "E1_source_only",
+    "evidenceScope": "source_name_only",
+    "frameClockStatus": "unverified",
+    "timeMappingStatus": "unverified_after_local_change",
+    "periods": [],
+    "zones": [],
+    "capabilities": [
+      "source_name_routing_candidate"
+    ],
+    "routes": [],
+    "unknowns": [
+      "blind_spots_unknown",
+      "camera_time_mapping_unvalidated",
+      "current_scene_unknown",
+      "frame_clock_unverified",
+      "human_review_pending",
+      "lighting_visibility_unknown",
+      "pixel_evidence_unavailable",
+      "view_geometry_unknown"
+    ]
+  },
+  {
     "id": "cam-nvr-main-02-037",
     "name": "财务室",
     "sourceName": "财务室",
@@ -6104,8 +6160,8 @@
   },
   {
     "id": "cam-nvr-main-03-003-20260904",
-    "name": "（NVR名称为空）",
-    "sourceName": "（NVR名称为空）",
+    "name": "IPCamera 03",
+    "sourceName": "IPCamera 03",
     "recorder": "nvr-main-03",
     "channel": "3",
     "onlineClaim": false,
@@ -6377,7 +6433,7 @@
     "sourceName": "四楼瓶装水",
     "recorder": "nvr-main-03",
     "channel": "10",
-    "onlineClaim": false,
+    "onlineClaim": true,
     "evidenceLevel": "E1_source_only",
     "evidenceScope": "source_name_only",
     "frameClockStatus": "unverified",
@@ -6597,7 +6653,7 @@
     "sourceName": "一楼快递架TP摄像头",
     "recorder": "nvr-main-03",
     "channel": "16",
-    "onlineClaim": false,
+    "onlineClaim": true,
     "evidenceLevel": "E1_source_only",
     "evidenceScope": "source_name_only",
     "frameClockStatus": "unverified",
@@ -6710,6 +6766,34 @@
     "recorder": "nvr-main-03",
     "channel": "20",
     "onlineClaim": true,
+    "evidenceLevel": "E1_source_only",
+    "evidenceScope": "source_name_only",
+    "frameClockStatus": "unverified",
+    "timeMappingStatus": "unverified_after_local_change",
+    "periods": [],
+    "zones": [],
+    "capabilities": [
+      "source_name_routing_candidate"
+    ],
+    "routes": [],
+    "unknowns": [
+      "blind_spots_unknown",
+      "camera_time_mapping_unvalidated",
+      "current_scene_unknown",
+      "frame_clock_unverified",
+      "human_review_pending",
+      "lighting_visibility_unknown",
+      "pixel_evidence_unavailable",
+      "view_geometry_unknown"
+    ]
+  },
+  {
+    "id": "cam-nvr-main-03-021",
+    "name": "IPCamera 21",
+    "sourceName": "IPCamera 21",
+    "recorder": "nvr-main-03",
+    "channel": "21",
+    "onlineClaim": false,
     "evidenceLevel": "E1_source_only",
     "evidenceScope": "source_name_only",
     "frameClockStatus": "unverified",
