@@ -14,7 +14,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "铝排切料",
-      "observed_at": "2026-12-17T20:00:39.0786974+08:00"
+      "observed_at": "2026-12-18T19:30:09.4728454+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-002",
@@ -30,7 +30,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "铝板切料",
-      "observed_at": "2026-12-17T20:00:39.0790308+08:00"
+      "observed_at": "2026-12-18T19:30:09.4731248+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-003",
@@ -46,7 +46,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "3号通道后段",
-      "observed_at": "2026-12-17T20:00:39.0793290+08:00"
+      "observed_at": "2026-12-18T19:30:09.4734178+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-004",
@@ -62,7 +62,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "不锈钢切料",
-      "observed_at": "2026-12-17T20:00:39.0796219+08:00"
+      "observed_at": "2026-12-18T19:30:09.4736597+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-005",
@@ -78,7 +78,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "3号出货门",
-      "observed_at": "2026-12-17T20:00:39.0798629+08:00"
+      "observed_at": "2026-12-18T19:30:09.4739112+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-006",
@@ -94,7 +94,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "3号通道",
-      "observed_at": "2026-12-17T20:00:39.0801054+08:00"
+      "observed_at": "2026-12-18T19:30:09.4741636+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-007",
@@ -110,7 +110,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "中间过道前2台",
-      "observed_at": "2026-12-17T20:00:39.0803479+08:00"
+      "observed_at": "2026-12-18T19:30:09.4744626+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-008",
@@ -126,7 +126,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "3号通道前段",
-      "observed_at": "2026-12-17T20:00:39.0805984+08:00"
+      "observed_at": "2026-12-18T19:30:09.4747352+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-009",
@@ -142,7 +142,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "3号出货门2",
-      "observed_at": "2026-12-17T20:00:39.0808536+08:00"
+      "observed_at": "2026-12-18T19:30:09.4750720+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-010",
@@ -158,7 +158,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "双头铣1",
-      "observed_at": "2026-12-17T20:00:39.0811095+08:00"
+      "observed_at": "2026-12-18T19:30:09.4754451+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-011",
@@ -174,7 +174,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "磨床完工侧面",
-      "observed_at": "2026-12-17T20:00:39.0813187+08:00"
+      "observed_at": "2026-12-18T19:30:09.4757391+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-012",
@@ -190,7 +190,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "中间过道后3台",
-      "observed_at": "2026-12-17T20:00:39.0815307+08:00"
+      "observed_at": "2026-12-18T19:30:09.4760044+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-013",
@@ -206,7 +206,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "1号通道中间",
-      "observed_at": "2026-12-17T20:00:39.0817620+08:00"
+      "observed_at": "2026-12-18T19:30:09.4762405+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-014",
@@ -222,7 +222,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "铝板双头铣放料区",
-      "observed_at": "2026-12-17T20:00:39.0819743+08:00"
+      "observed_at": "2026-12-18T19:30:09.4765098+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-015",
@@ -238,7 +238,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "3号通道锯床1",
-      "observed_at": "2026-12-17T20:00:39.0822237+08:00"
+      "observed_at": "2026-12-18T19:30:09.4767464+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-016",
@@ -254,7 +254,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "毛板批量2",
-      "observed_at": "2026-12-17T20:00:39.0824887+08:00"
+      "observed_at": "2026-12-18T19:30:09.4770466+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-017",
@@ -270,7 +270,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "磨床2号",
-      "observed_at": "2026-12-17T20:00:39.0828484+08:00"
+      "observed_at": "2026-12-18T19:30:09.4772929+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-018-20261112",
@@ -286,7 +286,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "材多磨床",
-      "observed_at": "2026-12-17T20:00:39.0831269+08:00"
+      "observed_at": "2026-12-18T19:30:09.4775747+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-019",
@@ -302,7 +302,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "磨床1号",
-      "observed_at": "2026-12-17T20:00:39.0833598+08:00"
+      "observed_at": "2026-12-18T19:30:09.4778304+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-021",
@@ -318,7 +318,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "散切1号机",
-      "observed_at": "2026-12-17T20:00:39.0836212+08:00"
+      "observed_at": "2026-12-18T19:30:09.4781668+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-022",
@@ -334,7 +334,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "铝整板机",
-      "observed_at": "2026-12-17T20:00:39.0865637+08:00"
+      "observed_at": "2026-12-18T19:30:09.4785082+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-023",
@@ -350,7 +350,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "散切机台",
-      "observed_at": "2026-12-17T20:00:39.0870456+08:00"
+      "observed_at": "2026-12-18T19:30:09.4787539+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-033",
@@ -366,7 +366,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "1号通道锯床",
-      "observed_at": "2026-12-17T20:00:39.0874296+08:00"
+      "observed_at": "2026-12-18T19:30:09.4790044+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-034",
@@ -382,7 +382,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "3号出货门3",
-      "observed_at": "2026-12-17T20:00:39.0877398+08:00"
+      "observed_at": "2026-12-18T19:30:09.4792464+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-035",
@@ -398,7 +398,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "2号出货门2",
-      "observed_at": "2026-12-17T20:00:39.0880530+08:00"
+      "observed_at": "2026-12-18T19:30:09.4794999+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-037",
@@ -414,7 +414,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "铝板尾料存放区",
-      "observed_at": "2026-12-17T20:00:39.0883151+08:00"
+      "observed_at": "2026-12-18T19:30:09.4797515+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-038",
@@ -430,7 +430,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "磨床刷单区",
-      "observed_at": "2026-12-17T20:00:39.0885750+08:00"
+      "observed_at": "2026-12-18T19:30:09.4800457+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-039",
@@ -446,7 +446,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "大双头铣",
-      "observed_at": "2026-12-17T20:00:39.0888274+08:00"
+      "observed_at": "2026-12-18T19:30:09.4803331+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-044",
@@ -462,7 +462,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "高速机顶部监控",
-      "observed_at": "2026-12-17T20:00:39.0890912+08:00"
+      "observed_at": "2026-12-18T19:30:09.4806759+08:00"
     },
     {
       "camera_id": "cam-nvr-caiduo-045",
@@ -478,7 +478,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "3号通道锯床2",
-      "observed_at": "2026-12-17T20:00:39.0893338+08:00"
+      "observed_at": "2026-12-18T19:30:09.4809803+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-001",
@@ -494,7 +494,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "石林合",
-      "observed_at": "2026-12-17T20:00:38.3859764+08:00"
+      "observed_at": "2026-12-18T19:30:08.4565361+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-002",
@@ -510,7 +510,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "中通快递架",
-      "observed_at": "2026-12-17T20:00:38.3862949+08:00"
+      "observed_at": "2026-12-18T19:30:08.4568828+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-003",
@@ -526,7 +526,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "入库3",
-      "observed_at": "2026-12-17T20:00:38.3865858+08:00"
+      "observed_at": "2026-12-18T19:30:08.4571374+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-004",
@@ -542,7 +542,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&氧化称数量",
-      "observed_at": "2026-12-17T20:00:38.3869776+08:00"
+      "observed_at": "2026-12-18T19:30:08.4573408+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-005",
@@ -558,7 +558,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "快递打单区",
-      "observed_at": "2026-12-17T20:00:38.3872195+08:00"
+      "observed_at": "2026-12-18T19:30:08.4575687+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-006",
@@ -574,7 +574,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓@入库6架区",
-      "observed_at": "2026-12-17T20:00:38.3874646+08:00"
+      "observed_at": "2026-12-18T19:30:08.4577876+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-007",
@@ -590,7 +590,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "打包台",
-      "observed_at": "2026-12-17T20:00:38.3877115+08:00"
+      "observed_at": "2026-12-18T19:30:08.4580490+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-008",
@@ -606,7 +606,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "外发P货架",
-      "observed_at": "2026-12-17T20:00:38.3879281+08:00"
+      "observed_at": "2026-12-18T19:30:08.4582537+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-009",
@@ -622,7 +622,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&QC1桌",
-      "observed_at": "2026-12-17T20:00:38.3881348+08:00"
+      "observed_at": "2026-12-18T19:30:08.4584674+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-010",
@@ -638,7 +638,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓出货扫单区2",
-      "observed_at": "2026-12-17T20:00:38.3884009+08:00"
+      "observed_at": "2026-12-18T19:30:08.4587408+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-011",
@@ -654,7 +654,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "品检1",
-      "observed_at": "2026-12-17T20:00:38.3886789+08:00"
+      "observed_at": "2026-12-18T19:30:08.4590252+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-012",
@@ -670,7 +670,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&QC2桌",
-      "observed_at": "2026-12-17T20:00:38.3889754+08:00"
+      "observed_at": "2026-12-18T19:30:08.4592582+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-013",
@@ -686,7 +686,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&成品入库桌",
-      "observed_at": "2026-12-17T20:00:38.3891928+08:00"
+      "observed_at": "2026-12-18T19:30:08.4595067+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-014",
@@ -702,7 +702,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&入库2，3架区",
-      "observed_at": "2026-12-17T20:00:38.3894822+08:00"
+      "observed_at": "2026-12-18T19:30:08.4597420+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-015",
@@ -718,7 +718,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&入库1架区",
-      "observed_at": "2026-12-17T20:00:38.3897491+08:00"
+      "observed_at": "2026-12-18T19:30:08.4599575+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-016",
@@ -734,7 +734,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "外%外发库H架区",
-      "observed_at": "2026-12-17T20:00:38.3900282+08:00"
+      "observed_at": "2026-12-18T19:30:08.4601859+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-017",
@@ -750,7 +750,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&氧化出收货区",
-      "observed_at": "2026-12-17T20:00:38.3903170+08:00"
+      "observed_at": "2026-12-18T19:30:08.4603815+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-018",
@@ -766,7 +766,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "QC区",
-      "observed_at": "2026-12-17T20:00:38.3905673+08:00"
+      "observed_at": "2026-12-18T19:30:08.4605667+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-019",
@@ -782,7 +782,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "顺丰快递架",
-      "observed_at": "2026-12-17T20:00:38.3908414+08:00"
+      "observed_at": "2026-12-18T19:30:08.4607516+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-020",
@@ -798,7 +798,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&外发送货2架",
-      "observed_at": "2026-12-17T20:00:38.3910669+08:00"
+      "observed_at": "2026-12-18T19:30:08.4609348+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-021",
@@ -814,7 +814,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "外%外发区高",
-      "observed_at": "2026-12-17T20:00:38.3913083+08:00"
+      "observed_at": "2026-12-18T19:30:08.4611297+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-022",
@@ -830,7 +830,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&出货扫单区1",
-      "observed_at": "2026-12-17T20:00:38.3915917+08:00"
+      "observed_at": "2026-12-18T19:30:08.4613065+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-023",
@@ -846,7 +846,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&出货扫单区3",
-      "observed_at": "2026-12-17T20:00:38.3919073+08:00"
+      "observed_at": "2026-12-18T19:30:08.4614813+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-025",
@@ -862,7 +862,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "Camera 01",
-      "observed_at": "2026-12-17T20:00:38.3922145+08:00"
+      "observed_at": "2026-12-18T19:30:08.4617011+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-026",
@@ -878,7 +878,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&客诉架过道",
-      "observed_at": "2026-12-17T20:00:38.3924767+08:00"
+      "observed_at": "2026-12-18T19:30:08.4619640+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-028",
@@ -894,7 +894,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "铁皮房车床",
-      "observed_at": "2026-12-17T20:00:38.3927521+08:00"
+      "observed_at": "2026-12-18T19:30:08.4621672+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-029",
@@ -910,7 +910,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "三楼楼梯口",
-      "observed_at": "2026-12-17T20:00:38.3929645+08:00"
+      "observed_at": "2026-12-18T19:30:08.4623474+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-034",
@@ -926,7 +926,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "三楼电梯口",
-      "observed_at": "2026-12-17T20:00:38.3932000+08:00"
+      "observed_at": "2026-12-18T19:30:08.4625219+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-036",
@@ -942,7 +942,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&成品大件区右",
-      "observed_at": "2026-12-17T20:00:38.3934216+08:00"
+      "observed_at": "2026-12-18T19:30:08.4627132+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-037",
@@ -958,7 +958,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "外%外发库E架区",
-      "observed_at": "2026-12-17T20:00:38.3936674+08:00"
+      "observed_at": "2026-12-18T19:30:08.4628926+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-039",
@@ -974,7 +974,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "U钻打孔区",
-      "observed_at": "2026-12-17T20:00:38.3939424+08:00"
+      "observed_at": "2026-12-18T19:30:08.4630672+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-041",
@@ -990,7 +990,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "厂房后门",
-      "observed_at": "2026-12-17T20:00:38.3941911+08:00"
+      "observed_at": "2026-12-18T19:30:08.4632618+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-042",
@@ -1006,7 +1006,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "外发材料入库架",
-      "observed_at": "2026-12-17T20:00:38.3944486+08:00"
+      "observed_at": "2026-12-18T19:30:08.4634361+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-043",
@@ -1022,7 +1022,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&打包仓门口",
-      "observed_at": "2026-12-17T20:00:38.3946475+08:00"
+      "observed_at": "2026-12-18T19:30:08.4636102+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-044",
@@ -1038,7 +1038,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&入库4，5架区",
-      "observed_at": "2026-12-17T20:00:38.3948811+08:00"
+      "observed_at": "2026-12-18T19:30:08.4638008+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-046",
@@ -1054,7 +1054,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "外%外发区通道",
-      "observed_at": "2026-12-17T20:00:38.3950818+08:00"
+      "observed_at": "2026-12-18T19:30:08.4639733+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-047",
@@ -1070,7 +1070,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&成品区走道",
-      "observed_at": "2026-12-17T20:00:38.3953244+08:00"
+      "observed_at": "2026-12-18T19:30:08.4641447+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-048",
@@ -1086,7 +1086,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "阳极分拣区",
-      "observed_at": "2026-12-17T20:00:38.3955480+08:00"
+      "observed_at": "2026-12-18T19:30:08.4643387+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-049",
@@ -1102,7 +1102,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "简易车床扫单",
-      "observed_at": "2026-12-17T20:00:38.3958037+08:00"
+      "observed_at": "2026-12-18T19:30:08.4645498+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-050",
@@ -1118,7 +1118,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&打包台",
-      "observed_at": "2026-12-17T20:00:38.3960365+08:00"
+      "observed_at": "2026-12-18T19:30:08.4647484+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-051",
@@ -1134,7 +1134,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&表面处理收货区",
-      "observed_at": "2026-12-17T20:00:38.3963082+08:00"
+      "observed_at": "2026-12-18T19:30:08.4649920+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-052",
@@ -1150,7 +1150,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "外%外发库D区",
-      "observed_at": "2026-12-17T20:00:38.3965715+08:00"
+      "observed_at": "2026-12-18T19:30:08.4652427+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-053",
@@ -1166,7 +1166,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "后加工",
-      "observed_at": "2026-12-17T20:00:38.3968350+08:00"
+      "observed_at": "2026-12-18T19:30:08.4654893+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-054",
@@ -1182,7 +1182,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&表面处理称重",
-      "observed_at": "2026-12-17T20:00:38.3970777+08:00"
+      "observed_at": "2026-12-18T19:30:08.4657399+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-055",
@@ -1198,7 +1198,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&打包仓过道",
-      "observed_at": "2026-12-17T20:00:38.3972905+08:00"
+      "observed_at": "2026-12-18T19:30:08.4659502+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-056",
@@ -1209,12 +1209,12 @@
         "isapi_input_proxy_configuration",
         "isapi_input_proxy_status"
       ],
-      "online_claim": false,
+      "online_claim": true,
       "recorder_id": "nvr-main-01",
-      "status_claim": "offline",
+      "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&成品库门口",
-      "observed_at": "2026-12-17T20:00:38.3975531+08:00"
+      "observed_at": "2026-12-18T19:30:08.4661885+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-057",
@@ -1230,7 +1230,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&客诉架区",
-      "observed_at": "2026-12-17T20:00:38.3978182+08:00"
+      "observed_at": "2026-12-18T19:30:08.4664481+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-058",
@@ -1246,7 +1246,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&成品大件区左",
-      "observed_at": "2026-12-17T20:00:38.3980674+08:00"
+      "observed_at": "2026-12-18T19:30:08.4667030+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-059",
@@ -1262,7 +1262,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "后加工称数",
-      "observed_at": "2026-12-17T20:00:38.3983014+08:00"
+      "observed_at": "2026-12-18T19:30:08.4669677+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-060",
@@ -1278,7 +1278,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&打包仓门口外",
-      "observed_at": "2026-12-17T20:00:38.3985375+08:00"
+      "observed_at": "2026-12-18T19:30:08.4672343+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-061",
@@ -1294,7 +1294,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "仓&打包仓区",
-      "observed_at": "2026-12-17T20:00:38.3987259+08:00"
+      "observed_at": "2026-12-18T19:30:08.4674654+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-062",
@@ -1310,7 +1310,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "外%外发收货区",
-      "observed_at": "2026-12-17T20:00:38.3989584+08:00"
+      "observed_at": "2026-12-18T19:30:08.4677557+08:00"
     },
     {
       "camera_id": "cam-nvr-main-01-064",
@@ -1326,7 +1326,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "后门区右",
-      "observed_at": "2026-12-17T20:00:38.3991941+08:00"
+      "observed_at": "2026-12-18T19:30:08.4681674+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-001",
@@ -1342,7 +1342,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "一楼大门口",
-      "observed_at": "2026-12-17T20:00:38.5782641+08:00"
+      "observed_at": "2026-12-18T19:30:08.6625705+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-002",
@@ -1358,7 +1358,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "一楼鱼眼1",
-      "observed_at": "2026-12-17T20:00:38.5785549+08:00"
+      "observed_at": "2026-12-18T19:30:08.6628410+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-003",
@@ -1374,7 +1374,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "一楼快递架",
-      "observed_at": "2026-12-17T20:00:38.5788409+08:00"
+      "observed_at": "2026-12-18T19:30:08.6631087+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-004",
@@ -1390,7 +1390,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "侧门",
-      "observed_at": "2026-12-17T20:00:38.5791270+08:00"
+      "observed_at": "2026-12-18T19:30:08.6634033+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-005",
@@ -1406,7 +1406,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "一楼侧门",
-      "observed_at": "2026-12-17T20:00:38.5793947+08:00"
+      "observed_at": "2026-12-18T19:30:08.6637125+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-006-20260815",
@@ -1422,7 +1422,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "二楼电脑锣",
-      "observed_at": "2026-12-17T20:00:38.5796333+08:00"
+      "observed_at": "2026-12-18T19:30:08.6639249+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-007-20260815",
@@ -1438,7 +1438,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "二楼小办公室",
-      "observed_at": "2026-12-17T20:00:38.5799070+08:00"
+      "observed_at": "2026-12-18T19:30:08.6641430+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-008",
@@ -1454,7 +1454,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "三楼线割扫码",
-      "observed_at": "2026-12-17T20:00:38.5801537+08:00"
+      "observed_at": "2026-12-18T19:30:08.6643311+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-009",
@@ -1470,7 +1470,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "三楼线割全区",
-      "observed_at": "2026-12-17T20:00:38.5804384+08:00"
+      "observed_at": "2026-12-18T19:30:08.6645301+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-010",
@@ -1486,7 +1486,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "二楼电脑锣T6",
-      "observed_at": "2026-12-17T20:00:38.5807224+08:00"
+      "observed_at": "2026-12-18T19:30:08.6647171+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-011-20260818",
@@ -1502,7 +1502,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "尾1仓切铝板",
-      "observed_at": "2026-12-17T20:00:38.5810043+08:00"
+      "observed_at": "2026-12-18T19:30:08.6648962+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-012",
@@ -1518,7 +1518,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "表面处理2",
-      "observed_at": "2026-12-17T20:00:38.5812721+08:00"
+      "observed_at": "2026-12-18T19:30:08.6650897+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-013-20260821",
@@ -1534,7 +1534,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "二楼刷单架",
-      "observed_at": "2026-12-17T20:00:38.5815132+08:00"
+      "observed_at": "2026-12-18T19:30:08.6652678+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-014",
@@ -1550,7 +1550,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "二楼简易钻攻",
-      "observed_at": "2026-12-17T20:00:38.5817239+08:00"
+      "observed_at": "2026-12-18T19:30:08.6654439+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-015",
@@ -1566,7 +1566,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "三楼线割门口",
-      "observed_at": "2026-12-17T20:00:38.5820275+08:00"
+      "observed_at": "2026-12-18T19:30:08.6656943+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-016",
@@ -1582,7 +1582,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "车床打样区右",
-      "observed_at": "2026-12-17T20:00:38.5822619+08:00"
+      "observed_at": "2026-12-18T19:30:08.6659093+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-017-20261117",
@@ -1598,7 +1598,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "一楼洗手通道",
-      "observed_at": "2026-12-17T20:00:38.5824635+08:00"
+      "observed_at": "2026-12-18T19:30:08.6661132+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-018",
@@ -1614,7 +1614,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "外发H架",
-      "observed_at": "2026-12-17T20:00:38.5826445+08:00"
+      "observed_at": "2026-12-18T19:30:08.6663805+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-019",
@@ -1630,7 +1630,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "三楼激光",
-      "observed_at": "2026-12-17T20:00:38.5828242+08:00"
+      "observed_at": "2026-12-18T19:30:08.6666435+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-020",
@@ -1646,7 +1646,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "三楼后加工全区",
-      "observed_at": "2026-12-17T20:00:38.5830324+08:00"
+      "observed_at": "2026-12-18T19:30:08.6668997+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-021",
@@ -1662,7 +1662,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "三楼线割(办公室门口)",
-      "observed_at": "2026-12-17T20:00:38.5832746+08:00"
+      "observed_at": "2026-12-18T19:30:08.6671677+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-022",
@@ -1678,7 +1678,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "二楼办公室",
-      "observed_at": "2026-12-17T20:00:38.5835520+08:00"
+      "observed_at": "2026-12-18T19:30:08.6674150+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-023-20261209",
@@ -1694,7 +1694,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "三楼洗手通道",
-      "observed_at": "2026-12-17T20:00:38.5838154+08:00"
+      "observed_at": "2026-12-18T19:30:08.6677039+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-024",
@@ -1710,7 +1710,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "一楼双头铣",
-      "observed_at": "2026-12-17T20:00:38.5840213+08:00"
+      "observed_at": "2026-12-18T19:30:08.6679734+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-025",
@@ -1726,7 +1726,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "铁皮房车床大门",
-      "observed_at": "2026-12-17T20:00:38.5842012+08:00"
+      "observed_at": "2026-12-18T19:30:08.6682383+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-026",
@@ -1742,7 +1742,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "三楼办公室",
-      "observed_at": "2026-12-17T20:00:38.5843810+08:00"
+      "observed_at": "2026-12-18T19:30:08.6684262+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-027",
@@ -1758,7 +1758,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "后加工车方机区",
-      "observed_at": "2026-12-17T20:00:38.5846536+08:00"
+      "observed_at": "2026-12-18T19:30:08.6686564+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-028",
@@ -1774,7 +1774,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "二楼楼梯口",
-      "observed_at": "2026-12-17T20:00:38.5849346+08:00"
+      "observed_at": "2026-12-18T19:30:08.6689095+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-029",
@@ -1790,7 +1790,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "外发架办公区",
-      "observed_at": "2026-12-17T20:00:38.5852136+08:00"
+      "observed_at": "2026-12-18T19:30:08.6691642+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-030",
@@ -1806,7 +1806,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "一楼电脑锣刷单",
-      "observed_at": "2026-12-17T20:00:38.5854921+08:00"
+      "observed_at": "2026-12-18T19:30:08.6694307+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-031",
@@ -1822,7 +1822,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "一楼电梯口",
-      "observed_at": "2026-12-17T20:00:38.5857770+08:00"
+      "observed_at": "2026-12-18T19:30:08.6697175+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-032",
@@ -1838,7 +1838,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "尾料仓2",
-      "observed_at": "2026-12-17T20:00:38.5860635+08:00"
+      "observed_at": "2026-12-18T19:30:08.6700016+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-033",
@@ -1854,7 +1854,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "二楼铣床",
-      "observed_at": "2026-12-17T20:00:38.5863407+08:00"
+      "observed_at": "2026-12-18T19:30:08.6702879+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-034",
@@ -1870,7 +1870,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "铁皮房车床区",
-      "observed_at": "2026-12-17T20:00:38.5870004+08:00"
+      "observed_at": "2026-12-18T19:30:08.6705741+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-035-20261217",
@@ -1886,7 +1886,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "尾二仓门口",
-      "observed_at": "2026-12-17T20:00:38.5874229+08:00"
+      "observed_at": "2026-12-18T19:30:08.6708670+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-036-20261217",
@@ -1902,7 +1902,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "一楼料渣堆放区",
-      "observed_at": "2026-12-17T20:00:38.5878010+08:00"
+      "observed_at": "2026-12-18T19:30:08.6711363+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-037",
@@ -1918,7 +1918,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "财务室",
-      "observed_at": "2026-12-17T20:00:38.5882113+08:00"
+      "observed_at": "2026-12-18T19:30:08.6714276+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-038",
@@ -1934,7 +1934,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "尾1仓前门",
-      "observed_at": "2026-12-17T20:00:38.5886161+08:00"
+      "observed_at": "2026-12-18T19:30:08.6717079+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-039",
@@ -1950,7 +1950,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "二楼刷单区",
-      "observed_at": "2026-12-17T20:00:38.5890973+08:00"
+      "observed_at": "2026-12-18T19:30:08.6719910+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-040",
@@ -1966,7 +1966,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "三楼后加工去披风",
-      "observed_at": "2026-12-17T20:00:38.5897064+08:00"
+      "observed_at": "2026-12-18T19:30:08.6722356+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-041",
@@ -1982,7 +1982,39 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "外发E架",
-      "observed_at": "2026-12-17T20:00:38.5901368+08:00"
+      "observed_at": "2026-12-18T19:30:08.6724599+08:00"
+    },
+    {
+      "camera_id": "cam-nvr-main-02-042-20261218",
+      "channel_ref": "42",
+      "display_name_claim": "二楼洗手通道1",
+      "enabled_claim": null,
+      "metadata_provenance": [
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
+      ],
+      "online_claim": true,
+      "recorder_id": "nvr-main-02",
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "二楼洗手通道1",
+      "observed_at": "2026-12-18T19:30:08.6726583+08:00"
+    },
+    {
+      "camera_id": "cam-nvr-main-02-043-20261218",
+      "channel_ref": "43",
+      "display_name_claim": "二楼洗手通道2",
+      "enabled_claim": null,
+      "metadata_provenance": [
+        "isapi_input_proxy_configuration",
+        "isapi_input_proxy_status"
+      ],
+      "online_claim": true,
+      "recorder_id": "nvr-main-02",
+      "status_claim": "online",
+      "stream_profiles": [],
+      "nvr_display_name": "二楼洗手通道2",
+      "observed_at": "2026-12-18T19:30:08.6729092+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-044",
@@ -1998,7 +2030,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "尾二仓车床",
-      "observed_at": "2026-12-17T20:00:38.5904082+08:00"
+      "observed_at": "2026-12-18T19:30:08.6731748+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-045",
@@ -2014,7 +2046,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "三楼闲置",
-      "observed_at": "2026-12-17T20:00:38.5909710+08:00"
+      "observed_at": "2026-12-18T19:30:08.6734351+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-046",
@@ -2030,7 +2062,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "一楼车床靠里面",
-      "observed_at": "2026-12-17T20:00:38.5912658+08:00"
+      "observed_at": "2026-12-18T19:30:08.6736438+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-048",
@@ -2046,7 +2078,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "线割",
-      "observed_at": "2026-12-17T20:00:38.5916027+08:00"
+      "observed_at": "2026-12-18T19:30:08.6738353+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-049",
@@ -2062,7 +2094,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "一楼电脑锣过道",
-      "observed_at": "2026-12-17T20:00:38.5919406+08:00"
+      "observed_at": "2026-12-18T19:30:08.6740857+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-050",
@@ -2078,7 +2110,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "尾1仓后门",
-      "observed_at": "2026-12-17T20:00:38.5922360+08:00"
+      "observed_at": "2026-12-18T19:30:08.6743275+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-051",
@@ -2094,7 +2126,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "二楼攻牙机",
-      "observed_at": "2026-12-17T20:00:38.5925192+08:00"
+      "observed_at": "2026-12-18T19:30:08.6745723+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-052",
@@ -2110,7 +2142,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "车床",
-      "observed_at": "2026-12-17T20:00:38.5928060+08:00"
+      "observed_at": "2026-12-18T19:30:08.6747972+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-053",
@@ -2126,7 +2158,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "外发加过道",
-      "observed_at": "2026-12-17T20:00:38.5931173+08:00"
+      "observed_at": "2026-12-18T19:30:08.6901397+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-054",
@@ -2142,7 +2174,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "三楼打包台",
-      "observed_at": "2026-12-17T20:00:38.5934273+08:00"
+      "observed_at": "2026-12-18T19:30:08.6906839+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-055",
@@ -2158,7 +2190,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "后加工收料",
-      "observed_at": "2026-12-17T20:00:38.5937064+08:00"
+      "observed_at": "2026-12-18T19:30:08.6909956+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-057",
@@ -2174,7 +2206,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "尾二仓",
-      "observed_at": "2026-12-17T20:00:38.5939758+08:00"
+      "observed_at": "2026-12-18T19:30:08.6912654+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-058",
@@ -2190,7 +2222,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "尾二仓",
-      "observed_at": "2026-12-17T20:00:38.5943544+08:00"
+      "observed_at": "2026-12-18T19:30:08.6914951+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-059",
@@ -2206,7 +2238,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "一楼料渣区",
-      "observed_at": "2026-12-17T20:00:38.5947361+08:00"
+      "observed_at": "2026-12-18T19:30:08.6917030+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-060",
@@ -2222,7 +2254,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "二楼电梯口",
-      "observed_at": "2026-12-17T20:00:38.5950686+08:00"
+      "observed_at": "2026-12-18T19:30:08.6919600+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-061",
@@ -2238,7 +2270,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "三楼快走丝",
-      "observed_at": "2026-12-17T20:00:38.5954117+08:00"
+      "observed_at": "2026-12-18T19:30:08.6922441+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-062",
@@ -2254,7 +2286,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "U钻区",
-      "observed_at": "2026-12-17T20:00:38.5958040+08:00"
+      "observed_at": "2026-12-18T19:30:08.6925004+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-063",
@@ -2270,7 +2302,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "二楼铣床",
-      "observed_at": "2026-12-17T20:00:38.5961585+08:00"
+      "observed_at": "2026-12-18T19:30:08.6927240+08:00"
     },
     {
       "camera_id": "cam-nvr-main-02-064",
@@ -2286,7 +2318,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "铁皮房后门口",
-      "observed_at": "2026-12-17T20:00:38.5964333+08:00"
+      "observed_at": "2026-12-18T19:30:08.6929748+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-001",
@@ -2302,7 +2334,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "前台销售1",
-      "observed_at": "2026-12-17T20:00:38.7897570+08:00"
+      "observed_at": "2026-12-18T19:30:08.8361072+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-002",
@@ -2318,7 +2350,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "四楼楼梯口",
-      "observed_at": "2026-12-17T20:00:38.7909038+08:00"
+      "observed_at": "2026-12-18T19:30:08.8364621+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-003-20260904",
@@ -2334,7 +2366,7 @@
       "status_claim": "offline",
       "stream_profiles": [],
       "nvr_display_name": "IPCamera 03",
-      "observed_at": "2026-12-17T20:00:38.7916455+08:00"
+      "observed_at": "2026-12-18T19:30:08.8367508+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-004",
@@ -2350,7 +2382,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "食堂2",
-      "observed_at": "2026-12-17T20:00:38.7920935+08:00"
+      "observed_at": "2026-12-18T19:30:08.8370361+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-005",
@@ -2366,7 +2398,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "四楼刀具柜",
-      "observed_at": "2026-12-17T20:00:38.7924954+08:00"
+      "observed_at": "2026-12-18T19:30:08.8373206+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-006",
@@ -2382,7 +2414,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "前台销售",
-      "observed_at": "2026-12-17T20:00:38.7929067+08:00"
+      "observed_at": "2026-12-18T19:30:08.8376034+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-007",
@@ -2398,7 +2430,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "前台销售",
-      "observed_at": "2026-12-17T20:00:38.7932778+08:00"
+      "observed_at": "2026-12-18T19:30:08.8378950+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-008",
@@ -2414,7 +2446,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "四楼过道",
-      "observed_at": "2026-12-17T20:00:38.7935771+08:00"
+      "observed_at": "2026-12-18T19:30:08.8382019+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-009",
@@ -2430,7 +2462,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "厨房",
-      "observed_at": "2026-12-17T20:00:38.7939132+08:00"
+      "observed_at": "2026-12-18T19:30:08.8385225+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-010-20260815",
@@ -2446,7 +2478,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "四楼瓶装水",
-      "observed_at": "2026-12-17T20:00:38.7942195+08:00"
+      "observed_at": "2026-12-18T19:30:08.8388287+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-011-20260815",
@@ -2462,7 +2494,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "一楼瓶装水",
-      "observed_at": "2026-12-17T20:00:38.7945493+08:00"
+      "observed_at": "2026-12-18T19:30:08.8391172+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-012",
@@ -2478,7 +2510,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "食堂3",
-      "observed_at": "2026-12-17T20:00:38.7948838+08:00"
+      "observed_at": "2026-12-18T19:30:08.8394465+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-013",
@@ -2494,7 +2526,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "磨床2",
-      "observed_at": "2026-12-17T20:00:38.7951892+08:00"
+      "observed_at": "2026-12-18T19:30:08.8397501+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-014",
@@ -2510,7 +2542,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "厨房1",
-      "observed_at": "2026-12-17T20:00:38.7955280+08:00"
+      "observed_at": "2026-12-18T19:30:08.8400414+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-015",
@@ -2526,7 +2558,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "磨床3",
-      "observed_at": "2026-12-17T20:00:38.7959265+08:00"
+      "observed_at": "2026-12-18T19:30:08.8403269+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-016",
@@ -2537,12 +2569,12 @@
         "isapi_input_proxy_configuration",
         "isapi_input_proxy_status"
       ],
-      "online_claim": true,
+      "online_claim": false,
       "recorder_id": "nvr-main-03",
-      "status_claim": "online",
+      "status_claim": "offline",
       "stream_profiles": [],
       "nvr_display_name": "一楼快递架TP摄像头",
-      "observed_at": "2026-12-17T20:00:38.7962724+08:00"
+      "observed_at": "2026-12-18T19:30:08.8405469+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-017",
@@ -2558,7 +2590,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "磨床仓前门",
-      "observed_at": "2026-12-17T20:00:38.7966435+08:00"
+      "observed_at": "2026-12-18T19:30:08.8407631+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-018-20260825",
@@ -2574,7 +2606,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "二楼空压机房",
-      "observed_at": "2026-12-17T20:00:38.7969751+08:00"
+      "observed_at": "2026-12-18T19:30:08.8409655+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-019",
@@ -2590,7 +2622,7 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "磨床1",
-      "observed_at": "2026-12-17T20:00:38.7973641+08:00"
+      "observed_at": "2026-12-18T19:30:08.8411652+08:00"
     },
     {
       "camera_id": "cam-nvr-main-03-020",
@@ -2606,30 +2638,14 @@
       "status_claim": "online",
       "stream_profiles": [],
       "nvr_display_name": "四楼食堂",
-      "observed_at": "2026-12-17T20:00:38.7976696+08:00"
-    },
-    {
-      "camera_id": "cam-nvr-main-03-021",
-      "channel_ref": "21",
-      "display_name_claim": "IPCamera 21",
-      "enabled_claim": null,
-      "metadata_provenance": [
-        "isapi_input_proxy_configuration",
-        "isapi_input_proxy_status"
-      ],
-      "online_claim": false,
-      "recorder_id": "nvr-main-03",
-      "status_claim": "offline",
-      "stream_profiles": [],
-      "nvr_display_name": "IPCamera 21",
-      "observed_at": "2026-12-17T20:00:38.7979571+08:00"
+      "observed_at": "2026-12-18T19:30:08.8413888+08:00"
     }
   ],
   "count_matches_expectation": true,
-  "discovered_channel_count": 164,
+  "discovered_channel_count": 165,
   "errors": [],
-  "expected_channel_count": 164,
-  "observed_at": "2026-12-17T20:00:39.0893338+08:00",
+  "expected_channel_count": 165,
+  "observed_at": "2026-12-18T19:30:09.4809803+08:00",
   "privacy": {
     "contains_accounts": false,
     "contains_network_addresses": false,
@@ -2655,17 +2671,17 @@
       "manufacturer": "Hikvision",
       "model": "DS-8864N-K8",
       "firmware_version": "V4.32.115",
-      "observed_channel_count": 60
+      "observed_channel_count": 62
     },
     {
       "recorder_id": "nvr-main-03",
       "manufacturer": "Hikvision",
       "model": "DS-8632N-K8",
       "firmware_version": "V4.74.205",
-      "observed_channel_count": 21
+      "observed_channel_count": 20
     }
   ],
   "schema_version": "camera-inventory/v1",
-  "generated_at": "2026-12-17T20:01:15+08:00",
+  "generated_at": "2026-12-18T19:30:17+08:00",
   "observation_kind": "live_nvr_input_proxy_configuration_and_status"
 }

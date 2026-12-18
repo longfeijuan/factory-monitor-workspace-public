@@ -74,7 +74,7 @@ cam-nvr-main-01-052,nvr-main-01,52,外%外发库D区,,true,online
 cam-nvr-main-01-053,nvr-main-01,53,后加工,,true,online
 cam-nvr-main-01-054,nvr-main-01,54,仓&表面处理称重,,true,online
 cam-nvr-main-01-055,nvr-main-01,55,仓&打包仓过道,,true,online
-cam-nvr-main-01-056,nvr-main-01,56,仓&成品库门口,,false,offline
+cam-nvr-main-01-056,nvr-main-01,56,仓&成品库门口,,true,online
 cam-nvr-main-01-057,nvr-main-01,57,仓&客诉架区,,true,online
 cam-nvr-main-01-058,nvr-main-01,58,仓&成品大件区左,,true,online
 cam-nvr-main-01-059,nvr-main-01,59,后加工称数,,true,online
@@ -123,6 +123,8 @@ cam-nvr-main-02-038,nvr-main-02,38,尾1仓前门,,true,online
 cam-nvr-main-02-039,nvr-main-02,39,二楼刷单区,,true,online
 cam-nvr-main-02-040,nvr-main-02,40,三楼后加工去披风,,true,online
 cam-nvr-main-02-041,nvr-main-02,41,外发E架,,true,online
+cam-nvr-main-02-042-20261218,nvr-main-02,42,二楼洗手通道1,,true,online
+cam-nvr-main-02-043-20261218,nvr-main-02,43,二楼洗手通道2,,true,online
 cam-nvr-main-02-044,nvr-main-02,44,尾二仓车床,,true,online
 cam-nvr-main-02-045,nvr-main-02,45,三楼闲置,,true,online
 cam-nvr-main-02-046,nvr-main-02,46,一楼车床靠里面,,true,online
@@ -157,9 +159,8 @@ cam-nvr-main-03-012,nvr-main-03,12,食堂3,,true,online
 cam-nvr-main-03-013,nvr-main-03,13,磨床2,,true,online
 cam-nvr-main-03-014,nvr-main-03,14,厨房1,,true,online
 cam-nvr-main-03-015,nvr-main-03,15,磨床3,,true,online
-cam-nvr-main-03-016,nvr-main-03,16,一楼快递架TP摄像头,,true,online
+cam-nvr-main-03-016,nvr-main-03,16,一楼快递架TP摄像头,,false,offline
 cam-nvr-main-03-017,nvr-main-03,17,磨床仓前门,,true,online
 cam-nvr-main-03-018-20260825,nvr-main-03,18,二楼空压机房,,true,online
 cam-nvr-main-03-019,nvr-main-03,19,磨床1,,true,online
 cam-nvr-main-03-020,nvr-main-03,20,四楼食堂,,true,online
-cam-nvr-main-03-021,nvr-main-03,21,IPCamera 21,,false,offline
